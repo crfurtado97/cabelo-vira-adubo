@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projeto de extensão: cabelo das barbearias destinado para adubo na Horta Comunitária Girassol, em Joinville.">
+  <title>Cabelo Vira Adubo | Projeto de Extensão</title>
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- Meu CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== MENU ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="menu">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Cabelo Vira Adubo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#problema">O problema</a></li>
+          <li class="nav-item"><a class="nav-link" href="#como-funciona">Como funciona</a></li>
+          <li class="nav-item"><a class="nav-link" href="#parceiros">Parceiros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Fotos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resultados">Resultados</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== INÍCIO ===== -->
+  <header id="inicio" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 text-white">
+          <span class="badge bg-warning text-dark mb-3">Projeto de Extensão • Joinville/SC</span>
+          <h1 class="display-5 fw-bold">O cabelo daqui vira adubo</h1>
+          <p class="lead mt-3">
+            Todo dia as barbearias jogam fora um monte de cabelo no lixo comum.
+            Nesse projeto eu separei esse cabelo em lixeiras próprias, recolhi toda semana
+            e levei para a Horta Comunitária Girassol, onde ele vira adubo.
+          </p>
+          <a href="#como-funciona" class="btn btn-warning btn-lg mt-2">Ver como funciona</a>
+        </div>
+        <div class="col-lg-5 text-center">
+          <img src="img/cartaz.jpg" class="img-fluid rounded-4 shadow-lg hero-img" alt="Cartaz O cabelo daqui vira adubo na parede da barbearia">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== NÚMEROS ===== -->
+  <section class="numeros py-4">
+    <div class="container">
+      <div class="row text-center g-3">
+        <div class="col-6 col-md-3">
+          <h2 class="fw-bold mb-0"><span class="contador" data-valor="6">0</span></h2>
+          <small>unidades da barbearia</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="fw-bold mb-0"><span class="contador" data-valor="4">0</span></h2>
+          <small>semanas de coleta</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="fw-bold mb-0">~<span class="contador" data-valor="4">0</span> kg</h2>
+          <small>de cabelo reaproveitado</small>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="fw-bold mb-0"><span class="contador" data-valor="30">0</span></h2>
+          <small>famílias na horta</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== O PROBLEMA ===== -->
+  <section id="problema" class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-md-6">
+          <h2 class="titulo-secao">O problema</h2>
+          <p>
+            Conversando com o Fabio, dono da Barbearia Corsário, descobri que as 6 unidades
+            geram cerca de <strong>50 litros de cabelo por semana</strong>. Tudo isso ia para o lixo
+            comum, misturado com outras coisas, e ninguém nunca tinha pensado em outro destino.
+          </p>
+          <p>
+            Ao mesmo tempo, a Horta Comunitária Girassol faz compostagem e precisa de material
+            orgânico. O cabelo tem bastante nitrogênio e ajuda a terra a segurar a umidade.
+            Ou seja: de um lado sobrava, do outro faltava. Só precisava alguém ligar os dois.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <img src="img/fachada.jpg" class="img-fluid rounded-4 shadow" alt="Fachada de uma unidade da Barbearia Corsário">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMO FUNCIONA ===== -->
+  <section id="como-funciona" class="py-5 bg-claro">
+    <div class="container">
+      <h2 class="titulo-secao text-center">Como funciona</h2>
+      <p class="text-center text-muted mb-5">Uma ideia simples, sem custo para a barbearia e sem dar trabalho a mais para os barbeiros.</p>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card passo h-100">
+            <div class="card-body">
+              <span class="numero">1</span>
+              <h5 class="card-title mt-3">Lixeira "Só Cabelo"</h5>
+              <p class="card-text">Uma lixeira só para cabelo em cada unidade, com cartaz plastificado explicando o que pode e o que não pode.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card passo h-100">
+            <div class="card-body">
+              <span class="numero">2</span>
+              <h5 class="card-title mt-3">Orientação da equipe</h5>
+              <p class="card-text">Gravamos um vídeo com o dono da barbearia explicando a ideia, e ele foi enviado para as 6 unidades.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card passo h-100">
+            <div class="card-body">
+              <span class="numero">3</span>
+              <h5 class="card-title mt-3">Coleta semanal</h5>
+              <p class="card-text">Uma vez por semana eu passava em todas as unidades (uns 30 km de rota) para recolher o cabelo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card passo h-100">
+            <div class="card-body">
+              <span class="numero">4</span>
+              <h5 class="card-title mt-3">Entrega na horta</h5>
+              <p class="card-text">O cabelo foi entregue na Horta Girassol, onde entra na compostagem e na cobertura do solo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARCEIROS ===== -->
+  <section id="parceiros" class="py-5">
+    <div class="container">
+      <h2 class="titulo-secao text-center mb-5">Parceiros</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="img/lix5.jpg" class="card-img-top img-parceiro" alt="Lixeira para cabelo dentro da barbearia">
+            <div class="card-body">
+              <h5 class="card-title">Barbearia Corsário</h5>
+              <p class="card-text">Rede com 6 unidades em Joinville: Itinga, Atiradores, Anita Garibaldi, Floresta, Bucarein e Comasa. É quem gera o cabelo e fez a separação no dia a dia.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="img/horta2.jpg" class="card-img-top img-parceiro" alt="Canteiros da Horta Comunitária Girassol">
+            <div class="card-body">
+              <h5 class="card-title">Horta Comunitária Girassol</h5>
+              <p class="card-text">Existe desde 2009 no Jardim Iririú, é organizada pela Associação das Hortas Comunitárias e atende cerca de 30 famílias. O terreno foi cedido pela Prefeitura e antes era um depósito de lixo.</p>
+              <p class="small text-muted mb-3">Rua Alfonso Birckholz, 180 – Jardim Iririú</p>
+              <a href="https://www.instagram.com/hortagirassoljoinville" target="_blank" rel="noopener" class="btn btn-verde btn-sm">Instagram da horta</a>
+              <a href="https://www.youtube.com/watch?v=ntEjJPseKOQ" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-sm">Reportagem sobre a horta</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIA ===== -->
+  <section id="galeria" class="py-5 bg-claro">
+    <div class="container">
+      <h2 class="titulo-secao text-center">Fotos da ação</h2>
+      <p class="text-center text-muted mb-5">Clique na foto para ampliar.</p>
+      <!-- as fotos são criadas pelo script.js -->
+      <div class="row g-3" id="listaFotos"></div>
+    </div>
+  </section>
+
+  <!-- Modal para ampliar a foto -->
+  <div class="modal fade" id="modalFoto" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark">
+        <div class="modal-header border-0">
+          <h6 class="modal-title text-white" id="legendaFoto"></h6>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body text-center pt-0">
+          <img src="" id="imgModal" class="img-fluid rounded" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== LINHA DO TEMPO ===== -->
+  <section id="linha-do-tempo" class="py-5">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-md-7">
+          <h2 class="titulo-secao">Linha do tempo</h2>
+          <ul class="timeline">
+            <li><strong>02/10/2026</strong> – Primeira conversa com o Fabio e organização da ação</li>
+            <li><strong>05/10/2026</strong> – Instalação das lixeiras e cartazes nas 6 unidades</li>
+            <li><strong>10/10/2026</strong> – 1ª coleta</li>
+            <li><strong>18/10/2026</strong> – 2ª coleta</li>
+            <li><strong>28/10/2026</strong> – 3ª coleta</li>
+            <li><strong>19/11/2026</strong> – Entrega do cabelo na Horta Girassol</li>
+          </ul>
+        </div>
+        <div class="col-md-5">
+          <img src="img/selfie-horta.jpg" class="img-fluid rounded-4 shadow" alt="Eu na Horta Girassol no dia da entrega">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESULTADOS ===== -->
+  <section id="resultados" class="py-5 resultados text-white">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-md-6">
+          <h2 class="fw-bold">Resultado</h2>
+          <p class="lead">Cerca de <strong>4 kg de cabelo</strong> deixaram de ir para o aterro e viraram adubo.</p>
+          <p>
+            Na entrega, o Otanir, presidente da associação, me mostrou a diferença entre a terra
+            que passou pela compostagem e a terra comum. A compostada é bem mais avermelhada e
+            fofa, muito melhor para plantar. Agora o cabelo faz parte desse processo.
+          </p>
+          <p>
+            Uma coisa que me marcou: os barbeiros não faziam ideia de que cabelo podia virar adubo.
+            O que eles varriam todo dia passou a ser visto de outro jeito.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <img src="img/sacos.jpg" class="img-fluid rounded-4 shadow" alt="Sacos com o cabelo recolhido nas coletas">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ODS ===== -->
+  <section id="ods" class="py-5">
+    <div class="container">
+      <div class="card shadow-sm border-0">
+        <div class="card-body p-4 d-md-flex gap-4 align-items-start">
+          <div class="ods-box mb-3 mb-md-0">ODS<br><span>12</span></div>
+          <div>
+            <h3 class="h4 fw-bold">ODS 12 – Consumo e Produção Responsáveis</h3>
+            <p class="mb-2"><strong>Meta 12.5:</strong> até 2030, reduzir a geração de resíduos por meio da prevenção, redução, reciclagem e reúso.</p>
+            <p class="mb-0 text-muted">O projeto também conversa com o ODS 11 (cidades sustentáveis) e o ODS 2 (agricultura sustentável), dentro do programa Territórios Sustentáveis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUER FAZER TAMBÉM ===== -->
+  <section class="py-5 bg-claro">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-md-6">
+          <h2 class="titulo-secao">Quer fazer na sua barbearia?</h2>
+          <ol>
+            <li>Separe uma lixeira só para cabelo e coloque um cartaz explicando.</li>
+            <li>Combine com a equipe e lembre nas primeiras semanas.</li>
+            <li>Procure uma horta comunitária perto e combine as entregas.</li>
+          </ol>
+        </div>
+        <div class="col-md-6">
+          <img src="img/espiral.jpg" class="img-fluid rounded-4 shadow" alt="Canteiro em espiral na horta">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="py-4 text-white">
+    <div class="container text-center">
+      <p class="mb-1">Desenvolvido por <strong>Cristiano Furtado</strong> – Análise e Desenvolvimento de Sistemas – Unisociesc</p>
+      <p class="small mb-0">Projeto de Extensão Universitária • <span id="ano"></span></p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
